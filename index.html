@@ -7,8 +7,8 @@
   <!-- ======================================================
        TITRE & DESCRIPTION DU SITE (apparaissent dans Google / l'onglet)
        ====================================================== -->
-  <title>Virginie Courriers — Assistance dossiers JAF et Le Sas des Parents</title>
-  <meta name="description" content="Virginie Courriers : assistance administrative pour constituer ton dossier JAF, prêt à remettre à ton avocat, et Le Sas des Parents, espace d'écoute en visio pour les parents.">
+  <title>Virginie Votre Dossier JAF — Assistance dossiers JAF et Le Sas des Parents</title>
+  <meta name="description" content="Virginie Votre Dossier JAF : assistance administrative pour constituer ton dossier JAF, prêt à remettre à ton avocat, et Le Sas des Parents, espace d'écoute en visio pour les parents.">
 
   <!-- Police Google Fonts (tu peux la changer ici) -->
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
@@ -129,8 +129,11 @@ header.scrolle {
 }
 nav { display: flex; align-items: center; justify-content: space-between; }
 
-.logo { font-weight: 800; font-size: 1.4rem; }
-.logo span { background: var(--degrade); -webkit-background-clip: text; background-clip: text; background-clip: text; background-clip: text; background-clip: text; background-clip: text; background-clip: text; background-clip: text; background-clip: text; background-clip: text; background-clip: text; background-clip: text; background-clip: text; background-clip: text; background-clip: text; background-clip: text; background-clip: text; background-clip: text; background-clip: text; background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+.logo { display: flex; flex-direction: column; line-height: 1.2; }
+.logo-titre { font-weight: 800; font-size: 1.3rem; white-space: nowrap; }
+.logo-sous-titre { font-size: 0.72rem; font-weight: 600; color: var(--couleur-texte-2); letter-spacing: 0.2px; margin-top: 2px; }
+@media (max-width: 700px) { .logo-titre { font-size: 1.05rem; } .logo-sous-titre { font-size: 0.62rem; } }
+.logo-titre > span { background: var(--degrade); -webkit-background-clip: text; background-clip: text; background-clip: text; background-clip: text; background-clip: text; background-clip: text; background-clip: text; background-clip: text; background-clip: text; background-clip: text; background-clip: text; background-clip: text; background-clip: text; background-clip: text; background-clip: text; background-clip: text; background-clip: text; background-clip: text; background-clip: text; background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
 
 .menu { display: flex; gap: 32px; list-style: none; }
 .menu a { position: relative; font-weight: 600; color: var(--couleur-texte-2); transition: color 0.3s; }
@@ -466,7 +469,7 @@ footer .reseaux { justify-content: center; margin: 0 0 24px; }
      ========================================================== -->
 <header>
   <nav class="conteneur">
-    <a href="#accueil" class="logo">Virginie<span>Courriers</span></a>
+    <a href="#accueil" class="logo"><span class="logo-titre">Virginie <span>Votre Dossier JAF</span></span><span class="logo-sous-titre">Assistante Administrative Indépendante<br>Certification en formation juridique</span></a>
 
     <ul class="menu">
       <li><a href="#accueil">Accueil</a></li>
@@ -668,7 +671,7 @@ footer .reseaux { justify-content: center; margin: 0 0 24px; }
         <textarea name="message" placeholder="Votre message" required></textarea>
 
         <!-- Réglages FormSubmit (à ne pas supprimer) -->
-        <input type="hidden" name="_subject" value="Nouveau message depuis le site Virginie Courriers">
+        <input type="hidden" name="_subject" value="Nouveau message depuis le site Virginie Votre Dossier JAF">
         <input type="hidden" name="_template" value="table">
         <input type="hidden" name="_captcha" value="false">
         <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off"> <!-- anti-spam : doit rester vide -->
@@ -688,7 +691,7 @@ footer .reseaux { justify-content: center; margin: 0 0 24px; }
     <div class="reseaux">
       <a href="https://www.tiktok.com/@virginie.courriers" target="_blank"><i class="fa-brands fa-tiktok"></i></a>
     </div>
-    <p>© <span id="annee"></span> Virginie Courriers — Tous droits réservés.</p>
+    <p>© <span id="annee"></span> Virginie Votre Dossier JAF — Tous droits réservés.</p>
   </div>
 </footer>
 
