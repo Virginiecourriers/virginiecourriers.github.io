@@ -445,6 +445,17 @@ footer .reseaux { justify-content: center; margin: 0 0 24px; }
   section { padding: 80px 0; }
   .stats { grid-template-columns: 1fr; }
 }
+
+/* Témoignages : un encadré par témoignage, contour bleu foncé */
+.temoignage-encadre {
+  border: 2px solid #102a4c;
+  border-radius: 14px;
+  background: rgba(255,255,255,0.07);
+  padding: 20px 24px;
+  margin: 0 0 18px 0;
+  line-height: 1.65;
+}
+.temoignage-encadre em { color: var(--couleur-texte-2); }
 </style>
 </head>
 
@@ -586,10 +597,10 @@ footer .reseaux { justify-content: center; margin: 0 0 24px; }
     <p>Pas encore prête à te lancer ? Commence par une Bulle individuelle du Sas des Parents (45 min en visio, 35 €, déduits si tu prépares ensuite ton dossier avec moi).</p>
 
     <h3>Ce que disent les parents que j'accompagne</h3>
-    <blockquote>« Merci beaucoup Virginie pour vos conseils et pour le temps que vous prenez pour m'aider à préparer mon dossier. Vos conseils me sont vraiment précieux et m'aident à mieux préparer mon audience. »<br><em>— Une maman accompagnée</em></blockquote>
-    <blockquote>« Virginie, comment vous dire merci de votre réactivité, ainsi que vos conseils et surtout votre bienveillance. C'était éparpillé dans ma tête, vous m'avez structurée pour y voir plus clair. »<br><em>— Une maman accompagnée</em></blockquote>
-    <blockquote>« Merci pour votre belle humanité. Ceux qui ont souffert savent combien une main tendue peut compter. »<br><em>— Un parent accompagné</em></blockquote>
-    <blockquote>« Merci beaucoup pour votre gentillesse et votre bienveillance. Ça fait du bien de savoir qu'il y a encore des personnes qui prennent le temps d'écouter et de tendre la main. »<br><em>— Une maman accompagnée</em></blockquote>
+    <blockquote class="temoignage-encadre">« Merci beaucoup Virginie pour vos conseils et pour le temps que vous prenez pour m'aider à préparer mon dossier. Vos conseils me sont vraiment précieux et m'aident à mieux préparer mon audience. »<br><em>— Une maman accompagnée</em></blockquote>
+    <blockquote class="temoignage-encadre">« Virginie, comment vous dire merci de votre réactivité, ainsi que vos conseils et surtout votre bienveillance. C'était éparpillé dans ma tête, vous m'avez structurée pour y voir plus clair. »<br><em>— Une maman accompagnée</em></blockquote>
+    <blockquote class="temoignage-encadre">« Merci pour votre belle humanité. Ceux qui ont souffert savent combien une main tendue peut compter. »<br><em>— Un parent accompagné</em></blockquote>
+    <blockquote class="temoignage-encadre">« Merci beaucoup pour votre gentillesse et votre bienveillance. Ça fait du bien de savoir qu'il y a encore des personnes qui prennent le temps d'écouter et de tendre la main. »<br><em>— Une maman accompagnée</em></blockquote>
 
     <h3>Questions fréquentes</h3>
     <p><strong>Comment préparer un dossier pour le JAF ?</strong><br>Rassemble toutes tes pièces (captures, courriers, attestations, justificatifs), classe-les par date et numérote-les avec un sommaire. C'est ce classement chronologique que je réalise pour toi, pour un dossier prêt à remettre à ton avocat.</p>
